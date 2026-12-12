@@ -1,5 +1,6 @@
 import {
   BookOpen,
+  Bot,
   Brain,
   Briefcase,
   Calculator,
@@ -42,6 +43,7 @@ export const DECK_ICONS: Record<string, { icon: LucideIcon; label: string }> = {
   plane: { icon: Plane, label: 'Reisen' },
   rocket: { icon: Rocket, label: 'Weltraum' },
   code: { icon: Code, label: 'Programmieren' },
+  bot: { icon: Bot, label: 'KI' },
   terminal: { icon: Terminal, label: 'Konsole' },
   container: { icon: Container, label: 'Container' },
   calculator: { icon: Calculator, label: 'Mathe' },

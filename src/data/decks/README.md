@@ -32,8 +32,8 @@ Prüfen vor dem Pull Request:
 - [x] Weltraum & Astronomie (2026-10-31)
 - [x] Geld & Finanzen (2026-11-07)
 - [x] Redewendungen und ihre Herkunft (2026-11-14)
+- [x] Künstliche Intelligenz: Grundbegriffe (2026-12-12)
 - [ ] Krypto & Blockchain
-- [ ] Künstliche Intelligenz: Grundbegriffe
 - [ ] IT-Sicherheit im Alltag
 - [ ] Erfindungen und ihre Erfinder
 - [ ] Philosophen und ihre Ideen
@@ -56,8 +56,8 @@ Prüfen vor dem Pull Request:
 
 ### Themen für Business English
 
-Marketing & Vertrieb, Zahlen und Berichte, Phrasal Verbs, Idioms, Remote Work, IT-Projekte, weitere Grammatik-Eselsbrücken, weitere False Friends.
+Marketing & Vertrieb, Phrasal Verbs, Idioms, IT-Projekte, weitere Grammatik-Eselsbrücken, weitere False Friends.
 
 ### Themen für Programmieren Basics
 
-Mehr JavaScript, weitere SOLID-Prinzipien, Cloud & DevOps, Netzwerke, reguläre Ausdrücke, Web-Sicherheit (OWASP), Anmeldung & Tokens (OAuth, JWT).
+Mehr JavaScript, weitere SOLID-Prinzipien, Cloud & DevOps, Netzwerke, Verschlüsselung (symmetrisch, asymmetrisch, TLS), Datenbanken vertieft (Joins, Transaktionen).

@@ -1,4 +1,5 @@
 import type { Deck } from '../types';
+import { aiDeck } from './decks/ai';
 import { businessEnglishDeck } from './decks/business-english';
 import { biasesDeck } from './decks/biases';
 import { dockerKubernetesDeck } from './decks/docker-kubernetes';
@@ -42,4 +43,5 @@ export const builtInDecks: SeedDeck[] = [
   spaceDeck,
   financeDeck,
   idiomsDeck,
+  aiDeck,
 ];

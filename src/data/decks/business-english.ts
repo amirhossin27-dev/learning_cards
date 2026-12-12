@@ -225,6 +225,32 @@ const feedback = group('Feedback geben', [
   { front: 'performance review', back: 'Mitarbeitergespräch, Leistungsbeurteilung', example: 'My annual performance review is next week.', note: 'Auch: appraisal.' },
 ]);
 
+const remote = group('Remote Work', [
+  { front: 'to work remotely', back: 'von außerhalb des Büros arbeiten, ortsunabhängig arbeiten', example: 'Most of our developers work remotely.', note: 'Das Nomen: remote work.' },
+  { front: 'hybrid work', back: 'hybrides Arbeiten (teils im Büro, teils zu Hause)', example: 'We have a hybrid work model: two days in the office, three at home.' },
+  { front: 'to work from home (WFH)', back: 'von zu Hause arbeiten, im Homeoffice sein', example: "I'm working from home today, so let's do a video call.", note: 'Das deutsche „Homeoffice machen“ heißt auf Englisch to work from home.' },
+  { front: 'home office', back: 'Arbeitszimmer zu Hause', example: 'I set up a small home office in the spare room.', note: 'Falle: „the Home Office“ ist in Großbritannien das Innenministerium.' },
+  { front: 'time zone', back: 'Zeitzone', example: "Our team in Singapore is in a different time zone, so let's meet at 9 am our time." },
+  { front: 'to commute', back: 'pendeln (zur Arbeit)', example: 'I used to commute an hour each way – now I work from home.', note: 'Der Pendler: commuter.' },
+  { front: 'work-life balance', back: 'Gleichgewicht zwischen Arbeit und Privatleben', example: 'Flexible hours have really improved my work-life balance.' },
+  { front: 'bandwidth', back: 'Kapazität, Zeit (für weitere Aufgaben)', example: "I don't have the bandwidth to take on another project right now.", note: 'Eigentlich die Bandbreite einer Datenleitung – im Büro-Englisch gern für die eigene Kapazität.' },
+  { front: 'asynchronous (async)', back: 'zeitversetzt (nicht gleichzeitig)', example: "Let's discuss this async in the chat instead of scheduling another meeting." },
+  { front: 'to log off', back: 'sich abmelden; Feierabend machen', example: "I'm logging off for today – see you tomorrow!" },
+]);
+
+const numbers = group('Zahlen & Berichte', [
+  { front: 'figures', back: 'Zahlen, Zahlenwerte', example: 'The sales figures for March look promising.', note: 'Achtung Komma und Punkt: 3.5 % heißt „three point five per cent“, 1,000 sind tausend.' },
+  { front: 'to rise', back: 'steigen', example: 'Revenue rose by 12 % last year.', note: 'rise – rose – risen. Mit Objekt (etwas erhöhen): to raise prices.' },
+  { front: 'to decline', back: 'zurückgehen, sinken', example: 'Demand declined sharply in the second half of the year.', note: 'Auch: to drop, to fall, to decrease.' },
+  { front: 'to peak', back: 'den Höchststand erreichen', example: 'Website traffic peaked in December.' },
+  { front: 'to level off', back: 'sich einpendeln, stagnieren (nach Anstieg oder Rückgang)', example: 'After two years of growth, sales have levelled off.', note: 'Amerikanisch: leveled off.' },
+  { front: 'a sharp rise', back: 'ein starker, plötzlicher Anstieg', example: 'There was a sharp rise in costs in the third quarter.', note: 'Gegenstück: a slight rise = ein leichter Anstieg.' },
+  { front: 'year-on-year (YoY)', back: 'im Vergleich zum Vorjahr', example: 'Profits grew by 8 % year-on-year.', note: 'Amerikanisch meist: year-over-year.' },
+  { front: 'quarter (Q1–Q4)', back: 'Quartal', example: 'Our results for Q3 will be published next week.' },
+  { front: 'percentage point', back: 'Prozentpunkt', example: 'Unemployment fell by two percentage points, from 7 % to 5 %.', note: 'Von 7 % auf 5 % sind zwei Prozentpunkte, aber knapp 29 Prozent weniger.' },
+  { front: 'to account for', back: 'ausmachen (einen Anteil); erklären', example: 'Online sales account for 40 % of our revenue.' },
+]);
+
 export const businessEnglishDeck: SeedDeck = {
   id: 'business-english',
   name: 'Corporate Business English',
@@ -245,5 +271,6 @@ export const businessEnglishDeck: SeedDeck = {
     ...added('2026-10-31', [...phone, ...hiring]),
     ...added('2026-11-07', [...service, ...travel]),
     ...added('2026-11-14', [...contracts, ...feedback]),
+    ...added('2026-12-12', [...remote, ...numbers]),
   ],
 };

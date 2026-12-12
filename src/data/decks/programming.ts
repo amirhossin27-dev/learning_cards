@@ -16,6 +16,9 @@ const TESTING = 'Testen';
 const FORMATS = 'Datenformate';
 const SORTING = 'Sortieren & Suchen';
 const CLEAN = 'Clean Code';
+const REGEX = 'Reguläre Ausdrücke';
+const WEBSEC = 'Web-Sicherheit';
+const AUTH = 'Anmeldung & Tokens';
 
 // The first release.
 const classics = [
@@ -182,6 +185,35 @@ const cleanCode = group(CLEAN, [
   { front: 'Was ist ein Code-Review?', back: 'Andere lesen den Code gegen, bevor er übernommen wird, um Fehler zu finden und Wissen zu teilen.', note: 'Auf GitHub geschieht das meist im Pull Request.' },
 ]);
 
+const regex = group(REGEX, [
+  { front: 'Was ist ein regulärer Ausdruck (Regex)?', back: 'Ein Suchmuster für Text, z. B. um E-Mail-Adressen zu finden oder Eingaben zu prüfen.', note: 'Testen lassen sich Muster bequem auf Seiten wie regex101.com.' },
+  { front: 'Was bedeuten . * + ? in einem regulären Ausdruck?', back: '. = ein beliebiges Zeichen, * = beliebig oft (auch keinmal), + = mindestens einmal, ? = keinmal oder einmal.', note: 'colou?r passt auf color und colour.' },
+  { front: 'Was bedeuten ^ und $ in einem regulären Ausdruck?', back: '^ steht für den Anfang, $ für das Ende des Textes oder der Zeile.', note: '^\d+$ passt nur, wenn der ganze Text aus Ziffern besteht.' },
+  { front: 'Was bedeuten \d, \w und \s in einem regulären Ausdruck?', back: '\d = eine Ziffer, \w = ein Buchstabe, eine Ziffer oder ein Unterstrich, \s = ein Leerraum (Leerzeichen, Tab, Zeilenumbruch).', note: 'Großgeschrieben bedeuten sie das Gegenteil: \D = keine Ziffer.' },
+  { front: 'Was ist eine Zeichenklasse wie [abc]?', back: 'Sie passt auf genau ein Zeichen aus der Liste. [0-9] ist eine Ziffer, [^0-9] jedes Zeichen außer einer Ziffer.' },
+  { front: 'Wozu dienen runde Klammern in einem regulären Ausdruck?', back: 'Sie bilden Gruppen: Man kann sie gemeinsam wiederholen, z. B. (ab)+, und den gefundenen Teil später auslesen.' },
+  { front: 'Gierig vs. genügsam (Regex)', back: 'Gierige Muster wie .* nehmen so viel Text wie möglich, genügsame wie .*? so wenig wie möglich.', note: '<.*> findet in „<b>fett</b>“ den ganzen Text, <.*?> nur „<b>“.' },
+]);
+
+const webSecurity = group(WEBSEC, [
+  { front: 'Was sind die OWASP Top 10?', back: 'Eine Liste der zehn häufigsten Sicherheitsrisiken in Webanwendungen, herausgegeben vom Open Worldwide Application Security Project.', note: 'Wird alle paar Jahre aktualisiert; ganz oben steht derzeit fehlerhafte Zugriffskontrolle.' },
+  { front: 'Was ist CSRF?', back: 'Cross-Site Request Forgery: Eine fremde Seite bringt den Browser dazu, im Namen des angemeldeten Nutzers ungewollt Anfragen abzuschicken.', note: 'Schutz: CSRF-Tokens und das Cookie-Attribut SameSite.' },
+  { front: 'Was ist die Same-Origin-Policy?', back: 'Eine Sicherheitsregel im Browser: JavaScript einer Seite darf nur Antworten von derselben Herkunft lesen (gleiches Protokoll, gleiche Domain, gleicher Port).' },
+  { front: 'Was ist CORS?', back: 'Cross-Origin Resource Sharing: Ein Server erlaubt über HTTP-Header gezielt, dass bestimmte fremde Seiten seine Antworten lesen dürfen.', note: 'Die typische Fehlermeldung „blocked by CORS policy“ kommt vom Browser, nicht vom Server.' },
+  { front: 'Was ist eine Content Security Policy (CSP)?', back: 'Ein HTTP-Header, der festlegt, aus welchen Quellen eine Seite Skripte, Bilder usw. laden darf. Er erschwert XSS-Angriffe.' },
+  { front: 'Was sind Prepared Statements?', back: 'SQL-Abfragen mit Platzhaltern, deren Werte getrennt übergeben werden. So kann eine Eingabe nie als SQL-Code ausgeführt werden.', note: 'Der wichtigste Schutz gegen SQL-Injection.' },
+  { front: 'Was ist ein Salt beim Passwort-Hashing?', back: 'Ein zufälliger Wert, der vor dem Hashen an jedes Passwort gehängt wird. Gleiche Passwörter ergeben so verschiedene Hashes.', note: 'Dafür nimmt man langsame Verfahren wie bcrypt oder Argon2, nicht MD5 oder SHA-1.' },
+]);
+
+const auth = group(AUTH, [
+  { front: 'Authentifizierung vs. Autorisierung', back: 'Authentifizierung prüft, wer jemand ist (Anmeldung). Autorisierung prüft, was diese Person darf (Rechte).' },
+  { front: 'Was ist Zwei-Faktor-Authentifizierung (2FA)?', back: 'Eine Anmeldung mit zwei verschiedenen Nachweisen, z. B. Passwort plus Code aus einer App.', note: 'Die Faktoren: etwas, das man weiß, besitzt oder ist (z. B. Fingerabdruck).' },
+  { front: 'Session-Cookie vs. Token', back: 'Bei einer Session speichert der Server den Anmeldestatus, der Browser hat nur eine Session-ID im Cookie. Bei einem Token trägt der Client selbst einen signierten Nachweis mit.' },
+  { front: 'Was ist ein JWT?', back: 'Ein JSON Web Token: ein signierter Ausweis aus drei Teilen (Header, Inhalt, Signatur), mit dem ein Server ohne Datenbankabfrage prüfen kann, wer anfragt.', note: 'Der Inhalt ist nur kodiert, nicht verschlüsselt – keine Geheimnisse hineinschreiben.' },
+  { front: 'Was ist OAuth 2.0?', back: 'Ein Standard, mit dem eine App Zugriff auf Daten bei einem anderen Dienst bekommt, ohne das Passwort zu erfahren.', note: 'Beispiel: „Mit Google anmelden“. Die Anmeldung selbst regelt OpenID Connect, das auf OAuth aufbaut.' },
+  { front: 'Was ist Single Sign-On (SSO)?', back: 'Einmal anmelden und dann viele Anwendungen nutzen, ohne sich jeweils neu einzuloggen.', note: 'In Firmen typisch mit Microsoft Entra ID (früher Azure AD) oder Okta.' },
+]);
+
 export const programmingDeck: SeedDeck = {
   id: 'programming',
   name: 'Programmieren Basics',
@@ -197,5 +229,6 @@ export const programmingDeck: SeedDeck = {
     ...added('2026-10-31', [...shell, ...structures, ...python]),
     ...added('2026-11-07', [...git, ...javascript, ...testing]),
     ...added('2026-11-14', [...formats, ...sorting, ...cleanCode]),
+    ...added('2026-12-12', [...regex, ...webSecurity, ...auth]),
   ],
 };
