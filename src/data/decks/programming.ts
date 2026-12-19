@@ -19,6 +19,9 @@ const CLEAN = 'Clean Code';
 const REGEX = 'Reguläre Ausdrücke';
 const WEBSEC = 'Web-Sicherheit';
 const AUTH = 'Anmeldung & Tokens';
+const CRYPTO = 'Verschlüsselung';
+const DATABASES = 'Datenbanken';
+const CLOUD = 'Cloud & DevOps';
 
 // The first release.
 const classics = [
@@ -214,6 +217,35 @@ const auth = group(AUTH, [
   { front: 'Was ist Single Sign-On (SSO)?', back: 'Einmal anmelden und dann viele Anwendungen nutzen, ohne sich jeweils neu einzuloggen.', note: 'In Firmen typisch mit Microsoft Entra ID (früher Azure AD) oder Okta.' },
 ]);
 
+const crypto = group(CRYPTO, [
+  { front: 'Symmetrische vs. asymmetrische Verschlüsselung', back: 'Symmetrisch: Ein und derselbe Schlüssel ver- und entschlüsselt. Asymmetrisch: Ein öffentlicher Schlüssel verschlüsselt, nur der passende private Schlüssel entschlüsselt.', note: 'Symmetrisch ist viel schneller. Darum vereinbart man oft asymmetrisch einen Schlüssel und verschlüsselt die Daten dann symmetrisch.' },
+  { front: 'Was ist ein Schlüsselpaar?', back: 'Ein öffentlicher und ein privater Schlüssel, die zusammengehören. Den öffentlichen darf jeder kennen, den privaten nur der Besitzer.', note: 'Bekannt z. B. von SSH-Schlüsseln (id_ed25519 und id_ed25519.pub).' },
+  { front: 'Was ist AES?', back: 'Der Advanced Encryption Standard: das weltweit gängigste symmetrische Verschlüsselungsverfahren, z. B. für WLAN, Festplatten und HTTPS.' },
+  { front: 'Was ist TLS?', back: 'Transport Layer Security: das Protokoll, das Verbindungen im Internet verschlüsselt, z. B. bei HTTPS.', note: 'Der Vorgänger hieß SSL. Der Name hält sich noch in „SSL-Zertifikat“.' },
+  { front: 'Was ist ein TLS-Zertifikat?', back: 'Ein digitaler Ausweis einer Website: Er enthält ihren öffentlichen Schlüssel und ist von einer vertrauenswürdigen Stelle (Zertifizierungsstelle) unterschrieben.', note: 'Kostenlose Zertifikate gibt es z. B. bei Let’s Encrypt.' },
+  { front: 'Was ist eine digitale Signatur?', back: 'Ein Nachweis, dass Daten von einem bestimmten Absender stammen und unverändert sind. Signiert wird mit dem privaten, geprüft mit dem öffentlichen Schlüssel.' },
+  { front: 'Was ist Ende-zu-Ende-Verschlüsselung?', back: 'Nachrichten werden beim Absender ver- und erst beim Empfänger entschlüsselt. Auch der Anbieter dazwischen kann sie nicht lesen.', note: 'Bekannt von Messengern wie Signal und WhatsApp.' },
+]);
+
+const databases = group(DATABASES, [
+  { front: 'Was ist ein JOIN in SQL?', back: 'Eine Verknüpfung, die Zeilen aus zwei Tabellen über eine gemeinsame Spalte zusammenführt, z. B. Bestellungen mit den Kundendaten.' },
+  { front: 'INNER JOIN vs. LEFT JOIN', back: 'INNER JOIN liefert nur Zeilen mit Treffer in beiden Tabellen. LEFT JOIN liefert alle Zeilen der linken Tabelle, fehlende Werte rechts sind NULL.', note: 'Beispiel: LEFT JOIN zeigt auch Kunden ohne Bestellung.' },
+  { front: 'Was macht GROUP BY in SQL?', back: 'Fasst Zeilen mit gleichem Wert zu Gruppen zusammen, meist mit Funktionen wie COUNT, SUM oder AVG.', note: 'SELECT land, COUNT(*) FROM kunden GROUP BY land' },
+  { front: 'WHERE vs. HAVING in SQL', back: 'WHERE filtert einzelne Zeilen vor dem Gruppieren, HAVING filtert die Gruppen danach.', note: '… GROUP BY land HAVING COUNT(*) > 10' },
+  { front: 'Was ist eine Datenbank-Transaktion?', back: 'Mehrere Änderungen, die nur gemeinsam gelten: Entweder klappen alle (COMMIT), oder keine wird übernommen (ROLLBACK).', note: 'Klassisches Beispiel: eine Überweisung, bei der ein Konto belastet und ein anderes gutgeschrieben wird.' },
+  { front: 'Wofür steht ACID?', back: 'Für vier Eigenschaften zuverlässiger Transaktionen: Atomicity (ganz oder gar nicht), Consistency (Regeln bleiben erfüllt), Isolation (keine gegenseitige Störung), Durability (Gespeichertes bleibt).' },
+  { front: 'Was ist Normalisierung (Datenbank)?', back: 'Tabellen so aufteilen, dass jede Information nur an einer Stelle steht. Das vermeidet Widersprüche und doppelte Daten.', note: 'Die Stufen heißen Normalformen (1NF, 2NF, 3NF …).' },
+]);
+
+const cloud = group(CLOUD, [
+  { front: 'Was ist Cloud Computing?', back: 'Rechenleistung, Speicher und Software über das Internet nutzen, statt eigene Server zu betreiben – meist nach Verbrauch bezahlt.', note: 'Größte Anbieter: Amazon Web Services (AWS), Microsoft Azure, Google Cloud.' },
+  { front: 'IaaS, PaaS und SaaS', back: 'IaaS: gemietete Infrastruktur wie virtuelle Server. PaaS: Plattform, auf der man nur noch die eigene Anwendung betreibt. SaaS: fertige Software im Browser, z. B. Microsoft 365.', note: 'Von IaaS zu SaaS kümmert sich der Anbieter um immer mehr.' },
+  { front: 'Was ist DevOps?', back: 'Eine Arbeitsweise, bei der Entwicklung (Development) und Betrieb (Operations) eng zusammenarbeiten und vieles automatisieren, um Software schneller und zuverlässiger auszuliefern.' },
+  { front: 'Was ist Infrastructure as Code?', back: 'Server, Netzwerke und andere Infrastruktur werden in Dateien beschrieben und automatisch angelegt, statt sie von Hand einzurichten.', note: 'Bekannte Werkzeuge: Terraform, Ansible, AWS CloudFormation.' },
+  { front: 'Was bedeutet „Serverless“?', back: 'Man lädt nur einzelne Funktionen hoch. Der Cloud-Anbieter kümmert sich um die Server, startet sie bei Bedarf und berechnet nur die tatsächliche Laufzeit.', note: 'Server gibt es natürlich trotzdem – man sieht sie nur nicht. Beispiel: AWS Lambda.' },
+  { front: 'Horizontale vs. vertikale Skalierung', back: 'Vertikal: einen Server stärker machen (mehr CPU, mehr RAM). Horizontal: mehr Server dazunehmen und die Last verteilen.', note: 'Horizontal skaliert weiter, verlangt aber eine Anwendung, die auf mehreren Rechnern laufen kann.' },
+]);
+
 export const programmingDeck: SeedDeck = {
   id: 'programming',
   name: 'Programmieren Basics',
@@ -230,5 +262,6 @@ export const programmingDeck: SeedDeck = {
     ...added('2026-11-07', [...git, ...javascript, ...testing]),
     ...added('2026-11-14', [...formats, ...sorting, ...cleanCode]),
     ...added('2026-12-12', [...regex, ...webSecurity, ...auth]),
+    ...added('2026-12-19', [...crypto, ...databases, ...cloud]),
   ],
 };

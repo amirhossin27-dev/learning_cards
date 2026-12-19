@@ -251,6 +251,32 @@ const numbers = group('Zahlen & Berichte', [
   { front: 'to account for', back: 'ausmachen (einen Anteil); erklären', example: 'Online sales account for 40 % of our revenue.' },
 ]);
 
+const phrasalVerbs = group('Phrasal Verbs', [
+  { front: 'to carry out', back: 'durchführen, ausführen', example: 'We carried out a survey among our customers.' },
+  { front: 'to come up with', back: 'sich etwas ausdenken, auf etwas kommen', example: 'She came up with a great idea for the campaign.' },
+  { front: 'to set up', back: 'einrichten, gründen, organisieren', example: "I'll set up a meeting with the client for next week.", note: 'Als Nomen: a setup = ein Aufbau, eine Konfiguration.' },
+  { front: 'to put off', back: 'verschieben, aufschieben', example: "Let's put off the decision until we have the final figures.", note: 'Ähnlich: to postpone (förmlicher).' },
+  { front: 'to call off', back: 'absagen', example: 'The conference was called off because of the strike.', note: 'Ähnlich: to cancel.' },
+  { front: 'to figure out', back: 'herausfinden, verstehen, lösen', example: "We still need to figure out why the server crashed." },
+  { front: 'to run out of', back: 'etwas aufbrauchen, ausgehen (Vorrat, Zeit)', example: "We're running out of time – let's skip the last point.", note: 'Das Subjekt ist die Person: We ran out of paper = Uns ist das Papier ausgegangen.' },
+  { front: 'to turn down', back: 'ablehnen', example: 'He turned down the job offer because of the long commute.', note: 'Auch: leiser stellen (turn down the music).' },
+  { front: 'to bring up', back: '(ein Thema) ansprechen, zur Sprache bringen', example: "I'd like to bring up the budget issue in the next meeting.", note: 'Auch: Kinder großziehen.' },
+  { front: 'to fill in for someone', back: 'jemanden vertreten, für jemanden einspringen', example: "Can you fill in for me at tomorrow's meeting?" },
+]);
+
+const marketing = group('Marketing & Vertrieb', [
+  { front: 'target audience', back: 'Zielgruppe', example: 'Our target audience is small and medium-sized businesses.', note: 'Auch: target group.' },
+  { front: 'lead', back: 'Interessent, potenzieller Kunde (Vertriebskontakt)', example: 'The trade fair generated over 200 new leads.' },
+  { front: 'sales pitch', back: 'Verkaufsgespräch, Verkaufsargumentation', example: 'He gave a short sales pitch at the start of the meeting.' },
+  { front: 'unique selling point (USP)', back: 'Alleinstellungsmerkmal', example: 'Our USP is the 24-hour customer service.', note: 'Amerikanisch auch: unique selling proposition.' },
+  { front: 'to close a deal', back: 'einen Abschluss machen, ein Geschäft abschließen', example: 'We finally closed the deal with the Spanish distributor.' },
+  { front: 'market share', back: 'Marktanteil', example: 'The company increased its market share to 15 %.' },
+  { front: 'brand awareness', back: 'Markenbekanntheit', example: 'The campaign aims to increase brand awareness among young people.' },
+  { front: 'conversion rate', back: 'Konversionsrate (Anteil der Besucher, die z. B. kaufen)', example: 'The new checkout page improved our conversion rate by 2 %.' },
+  { front: 'upselling', back: 'Verkauf einer höherwertigen oder zusätzlichen Leistung', example: 'Upselling to the premium plan is a key goal for our sales team.', note: 'Verwandt: cross-selling = ergänzende Produkte anbieten.' },
+  { front: 'word of mouth', back: 'Mundpropaganda', example: 'Most of our new customers find us through word of mouth.' },
+]);
+
 export const businessEnglishDeck: SeedDeck = {
   id: 'business-english',
   name: 'Corporate Business English',
@@ -272,5 +298,6 @@ export const businessEnglishDeck: SeedDeck = {
     ...added('2026-11-07', [...service, ...travel]),
     ...added('2026-11-14', [...contracts, ...feedback]),
     ...added('2026-12-12', [...remote, ...numbers]),
+    ...added('2026-12-19', [...phrasalVerbs, ...marketing]),
   ],
 };
