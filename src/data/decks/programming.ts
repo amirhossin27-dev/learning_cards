@@ -22,6 +22,9 @@ const AUTH = 'Anmeldung & Tokens';
 const CRYPTO = 'Verschlüsselung';
 const DATABASES = 'Datenbanken';
 const CLOUD = 'Cloud & DevOps';
+const NETWORKS = 'Netzwerke';
+const PATTERNS = 'Entwurfsmuster';
+const CONCURRENCY = 'Nebenläufigkeit';
 
 // The first release.
 const classics = [
@@ -246,6 +249,35 @@ const cloud = group(CLOUD, [
   { front: 'Horizontale vs. vertikale Skalierung', back: 'Vertikal: einen Server stärker machen (mehr CPU, mehr RAM). Horizontal: mehr Server dazunehmen und die Last verteilen.', note: 'Horizontal skaliert weiter, verlangt aber eine Anwendung, die auf mehreren Rechnern laufen kann.' },
 ]);
 
+const networks = group(NETWORKS, [
+  { front: 'Was ist eine IP-Adresse?', back: 'Die Adresse eines Geräts im Netzwerk, z. B. 192.168.0.10. Über sie finden Datenpakete ihr Ziel.' },
+  { front: 'IPv4 vs. IPv6', back: 'IPv4-Adressen haben 32 Bit (rund 4,3 Milliarden Adressen) und sind knapp geworden. IPv6 hat 128 Bit – praktisch unbegrenzt viele.', note: 'IPv6 sieht z. B. so aus: 2001:db8::1' },
+  { front: 'Was ist ein Port?', back: 'Eine Nummer, die auf einem Rechner den richtigen Dienst auswählt. Die IP-Adresse ist das Haus, der Port die Wohnungstür.', note: 'Bekannte Ports: 22 (SSH), 80 (HTTP), 443 (HTTPS).' },
+  { front: 'TCP vs. UDP', back: 'TCP stellt sicher, dass alle Daten vollständig und in der richtigen Reihenfolge ankommen. UDP schickt schneller, aber ohne Garantie.', note: 'TCP für Webseiten und E-Mail, UDP für Videoanrufe und Spiele.' },
+  { front: 'Was macht ein Router?', back: 'Er verbindet Netzwerke und leitet Datenpakete auf dem richtigen Weg weiter, z. B. zwischen Heimnetz und Internet.' },
+  { front: 'Was ist DHCP?', back: 'Ein Dienst, der Geräten im Netzwerk automatisch eine IP-Adresse und weitere Einstellungen zuteilt.', note: 'Darum muss man zu Hause keine Adressen von Hand eintragen.' },
+  { front: 'Was macht ping?', back: 'Prüft, ob ein Rechner erreichbar ist, und misst, wie lange eine Antwort braucht.', note: 'ping example.com' },
+]);
+
+const patterns = group(PATTERNS, [
+  { front: 'Was ist ein Entwurfsmuster (Design Pattern)?', back: 'Eine bewährte Lösungsvorlage für ein häufiges Problem im Softwareentwurf.', note: 'Bekannt gemacht 1994 durch das Buch der „Gang of Four“.' },
+  { front: 'Was ist das Singleton-Muster?', back: 'Von einer Klasse gibt es nur genau ein Objekt, auf das alle zugreifen, z. B. für eine Konfiguration.', note: 'Sparsam einsetzen: Es erschwert das Testen.' },
+  { front: 'Was ist das Observer-Muster?', back: 'Objekte melden sich bei einem anderen an und werden automatisch benachrichtigt, wenn sich dort etwas ändert.', note: 'Event-Listener im Browser funktionieren so.' },
+  { front: 'Was ist das Factory-Muster?', back: 'Eine eigene Methode oder Klasse erzeugt Objekte. Der aufrufende Code muss nicht wissen, welche Klasse genau entsteht.' },
+  { front: 'Was ist das Strategy-Muster?', back: 'Austauschbare Algorithmen hinter einer gemeinsamen Schnittstelle, z. B. verschiedene Versandarten, die man zur Laufzeit wählt.' },
+  { front: 'Was ist das Adapter-Muster?', back: 'Eine Zwischenschicht, die eine Schnittstelle so übersetzt, dass sie zu einer anderen passt – wie ein Reisestecker.' },
+  { front: 'Was ist MVC?', back: 'Model-View-Controller: Daten (Model), Anzeige (View) und Steuerung (Controller) werden getrennt.', note: 'Verbreitet in Web-Frameworks wie Ruby on Rails, Django und ASP.NET.' },
+]);
+
+const concurrency = group(CONCURRENCY, [
+  { front: 'Prozess vs. Thread', back: 'Ein Prozess ist ein laufendes Programm mit eigenem Speicher. Threads sind Ausführungsstränge innerhalb eines Prozesses und teilen sich dessen Speicher.' },
+  { front: 'Nebenläufig vs. parallel', back: 'Nebenläufig: Mehrere Aufgaben wechseln sich ab und kommen gleichzeitig voran. Parallel: Sie laufen wirklich zur selben Zeit, z. B. auf mehreren Prozessorkernen.' },
+  { front: 'Was ist eine Race Condition?', back: 'Ein Fehler, bei dem das Ergebnis davon abhängt, welcher Thread zufällig zuerst auf gemeinsame Daten zugreift.', note: 'Typisch: Zwei Threads erhöhen gleichzeitig denselben Zähler, und eine Erhöhung geht verloren.' },
+  { front: 'Was ist ein Lock (Mutex)?', back: 'Eine Sperre, die sicherstellt, dass immer nur ein Thread einen bestimmten Codeabschnitt oder Datenbereich nutzt.', note: 'Mutex = mutual exclusion, gegenseitiger Ausschluss.' },
+  { front: 'Was ist ein Deadlock?', back: 'Zwei oder mehr Threads warten gegenseitig auf eine Sperre, die der andere hält – und keiner kommt mehr weiter.' },
+  { front: 'Was ist die Event Loop in JavaScript?', back: 'Der Mechanismus, mit dem JavaScript in nur einem Thread viele Aufgaben abarbeitet: Fertige Ereignisse und Rückrufe werden nacheinander aus einer Warteschlange ausgeführt.', note: 'Darum blockiert eine lange Berechnung die ganze Seite.' },
+]);
+
 export const programmingDeck: SeedDeck = {
   id: 'programming',
   name: 'Programmieren Basics',
@@ -263,5 +295,6 @@ export const programmingDeck: SeedDeck = {
     ...added('2026-11-14', [...formats, ...sorting, ...cleanCode]),
     ...added('2026-12-12', [...regex, ...webSecurity, ...auth]),
     ...added('2026-12-19', [...crypto, ...databases, ...cloud]),
+    ...added('2026-12-26', [...networks, ...patterns, ...concurrency]),
   ],
 };

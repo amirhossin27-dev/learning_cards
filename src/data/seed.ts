@@ -8,6 +8,7 @@ import { financeDeck } from './decks/finance';
 import { geographyDeck } from './decks/geography';
 import { historyDeck } from './decks/history';
 import { idiomsDeck } from './decks/idioms';
+import { inventionsDeck } from './decks/inventions';
 import { myVocabDeck } from './decks/my-vocab';
 import { philosophersDeck } from './decks/philosophers';
 import { programmingDeck } from './decks/programming';
@@ -46,4 +47,5 @@ export const builtInDecks: SeedDeck[] = [
   idiomsDeck,
   aiDeck,
   philosophersDeck,
+  inventionsDeck,
 ];

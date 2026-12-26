@@ -277,6 +277,32 @@ const marketing = group('Marketing & Vertrieb', [
   { front: 'word of mouth', back: 'Mundpropaganda', example: 'Most of our new customers find us through word of mouth.' },
 ]);
 
+const itProjects = group('IT-Projekte', [
+  { front: 'requirements', back: 'Anforderungen', example: "Let's collect the requirements before we start coding.", note: 'Das Lastenheft heißt oft requirements specification.' },
+  { front: 'backlog', back: 'Backlog, Liste offener Aufgaben', example: 'This feature is in the backlog, but not planned yet.' },
+  { front: 'sprint', back: 'Sprint (feste Arbeitsphase, meist zwei Wochen)', example: "We'll fix the login bug in the next sprint.", note: 'Aus Scrum. Am Ende steht ein sprint review.' },
+  { front: 'proof of concept (PoC)', back: 'Machbarkeitsnachweis', example: 'We built a quick proof of concept to test the new API.' },
+  { front: 'go-live', back: 'Produktivstart, Inbetriebnahme', example: 'The go-live of the new CRM is planned for March.', note: 'Als Verb: to go live.' },
+  { front: 'to roll out', back: 'einführen, ausrollen', example: 'We will roll out the update to all users next week.', note: 'Als Nomen: a rollout.' },
+  { front: 'downtime', back: 'Ausfallzeit, Stillstand', example: 'The migration will cause about two hours of downtime.' },
+  { front: 'workaround', back: 'Behelfslösung, Umgehungslösung', example: "There's no fix yet, but we found a workaround." },
+  { front: 'legacy system', back: 'Altsystem', example: 'Our billing still runs on a legacy system from the 1990s.' },
+  { front: 'to migrate', back: 'migrieren, umziehen (Daten oder Systeme)', example: "We're migrating all our data to the cloud." },
+]);
+
+const purchasing = group('Einkauf & Lieferanten', [
+  { front: 'supplier', back: 'Lieferant, Zulieferer', example: 'We are looking for a new supplier for packaging.' },
+  { front: 'purchase order (PO)', back: 'Bestellung, Bestellschein', example: 'Please send us a purchase order so we can process your request.' },
+  { front: 'to place an order', back: 'eine Bestellung aufgeben', example: "We'd like to place an order for 500 units." },
+  { front: 'lead time', back: 'Lieferzeit, Vorlaufzeit', example: 'The lead time for custom parts is six weeks.' },
+  { front: 'out of stock', back: 'nicht vorrätig, ausverkauft', example: 'This model is currently out of stock.', note: 'Gegenteil: in stock = vorrätig.' },
+  { front: 'backorder', back: 'Rückstand (bestellt, aber noch nicht lieferbar)', example: 'Your item is on backorder and will ship next month.' },
+  { front: 'volume discount', back: 'Mengenrabatt', example: 'We offer a 10 % volume discount on orders over 1,000 units.' },
+  { front: 'shipment', back: 'Lieferung, Sendung', example: 'The shipment left our warehouse this morning.' },
+  { front: 'payment terms', back: 'Zahlungsbedingungen', example: 'Our payment terms are 30 days net.', note: '„30 days net“ = zahlbar innerhalb von 30 Tagen ohne Abzug.' },
+  { front: 'to source', back: 'beschaffen, einkaufen (bei einem Lieferanten)', example: 'We source most of our components from Asia.' },
+]);
+
 export const businessEnglishDeck: SeedDeck = {
   id: 'business-english',
   name: 'Corporate Business English',
@@ -299,5 +325,6 @@ export const businessEnglishDeck: SeedDeck = {
     ...added('2026-11-14', [...contracts, ...feedback]),
     ...added('2026-12-12', [...remote, ...numbers]),
     ...added('2026-12-19', [...phrasalVerbs, ...marketing]),
+    ...added('2026-12-26', [...itProjects, ...purchasing]),
   ],
 };

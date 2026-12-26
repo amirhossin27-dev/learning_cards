@@ -34,9 +34,9 @@ Prüfen vor dem Pull Request:
 - [x] Redewendungen und ihre Herkunft (2026-11-14)
 - [x] Künstliche Intelligenz: Grundbegriffe (2026-12-12)
 - [x] Philosophen und ihre Ideen (2026-12-19)
+- [x] Erfindungen und ihre Erfinder (2026-12-26)
 - [ ] Krypto & Blockchain
 - [ ] IT-Sicherheit im Alltag
-- [ ] Erfindungen und ihre Erfinder
 - [ ] Der menschliche Körper
 - [ ] Tierwelt: erstaunliche Fakten
 - [ ] Deutsche Rechtschreibung: typische Fallen
@@ -56,8 +56,8 @@ Prüfen vor dem Pull Request:
 
 ### Themen für Business English
 
-Weitere Phrasal Verbs, Idioms, IT-Projekte, Einkauf & Lieferanten, weitere Grammatik-Eselsbrücken, weitere False Friends.
+Weitere Phrasal Verbs, Idioms, Personal & Führung, Rechtliches & Datenschutz, weitere Grammatik-Eselsbrücken, weitere False Friends.
 
 ### Themen für Programmieren Basics
 
-Mehr JavaScript, weitere SOLID-Prinzipien, Netzwerke (IP, Ports, TCP/UDP), Design Patterns, Nebenläufigkeit (Threads, async), Versionierung (SemVer).
+Mehr JavaScript, weitere SOLID-Prinzipien, Versionierung (SemVer), Logging & Monitoring, Barrierefreiheit im Web, Performance.
