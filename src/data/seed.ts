@@ -1,13 +1,17 @@
 import type { Deck } from '../types';
+import { aiDeck } from './decks/ai';
 import { businessEnglishDeck } from './decks/business-english';
 import { biasesDeck } from './decks/biases';
+import { bodyDeck } from './decks/body';
 import { dockerKubernetesDeck } from './decks/docker-kubernetes';
 import { englishGrammarDeck } from './decks/english-grammar';
 import { financeDeck } from './decks/finance';
 import { geographyDeck } from './decks/geography';
 import { historyDeck } from './decks/history';
 import { idiomsDeck } from './decks/idioms';
+import { inventionsDeck } from './decks/inventions';
 import { myVocabDeck } from './decks/my-vocab';
+import { philosophersDeck } from './decks/philosophers';
 import { programmingDeck } from './decks/programming';
 import { pythonDeck } from './decks/python';
 import { spaceDeck } from './decks/space';
@@ -42,4 +46,8 @@ export const builtInDecks: SeedDeck[] = [
   spaceDeck,
   financeDeck,
   idiomsDeck,
+  aiDeck,
+  philosophersDeck,
+  inventionsDeck,
+  bodyDeck,
 ];

@@ -225,6 +225,110 @@ const feedback = group('Feedback geben', [
   { front: 'performance review', back: 'Mitarbeitergespräch, Leistungsbeurteilung', example: 'My annual performance review is next week.', note: 'Auch: appraisal.' },
 ]);
 
+const remote = group('Remote Work', [
+  { front: 'to work remotely', back: 'von außerhalb des Büros arbeiten, ortsunabhängig arbeiten', example: 'Most of our developers work remotely.', note: 'Das Nomen: remote work.' },
+  { front: 'hybrid work', back: 'hybrides Arbeiten (teils im Büro, teils zu Hause)', example: 'We have a hybrid work model: two days in the office, three at home.' },
+  { front: 'to work from home (WFH)', back: 'von zu Hause arbeiten, im Homeoffice sein', example: "I'm working from home today, so let's do a video call.", note: 'Das deutsche „Homeoffice machen“ heißt auf Englisch to work from home.' },
+  { front: 'home office', back: 'Arbeitszimmer zu Hause', example: 'I set up a small home office in the spare room.', note: 'Falle: „the Home Office“ ist in Großbritannien das Innenministerium.' },
+  { front: 'time zone', back: 'Zeitzone', example: "Our team in Singapore is in a different time zone, so let's meet at 9 am our time." },
+  { front: 'to commute', back: 'pendeln (zur Arbeit)', example: 'I used to commute an hour each way – now I work from home.', note: 'Der Pendler: commuter.' },
+  { front: 'work-life balance', back: 'Gleichgewicht zwischen Arbeit und Privatleben', example: 'Flexible hours have really improved my work-life balance.' },
+  { front: 'bandwidth', back: 'Kapazität, Zeit (für weitere Aufgaben)', example: "I don't have the bandwidth to take on another project right now.", note: 'Eigentlich die Bandbreite einer Datenleitung – im Büro-Englisch gern für die eigene Kapazität.' },
+  { front: 'asynchronous (async)', back: 'zeitversetzt (nicht gleichzeitig)', example: "Let's discuss this async in the chat instead of scheduling another meeting." },
+  { front: 'to log off', back: 'sich abmelden; Feierabend machen', example: "I'm logging off for today – see you tomorrow!" },
+]);
+
+const numbers = group('Zahlen & Berichte', [
+  { front: 'figures', back: 'Zahlen, Zahlenwerte', example: 'The sales figures for March look promising.', note: 'Achtung Komma und Punkt: 3.5 % heißt „three point five per cent“, 1,000 sind tausend.' },
+  { front: 'to rise', back: 'steigen', example: 'Revenue rose by 12 % last year.', note: 'rise – rose – risen. Mit Objekt (etwas erhöhen): to raise prices.' },
+  { front: 'to decline', back: 'zurückgehen, sinken', example: 'Demand declined sharply in the second half of the year.', note: 'Auch: to drop, to fall, to decrease.' },
+  { front: 'to peak', back: 'den Höchststand erreichen', example: 'Website traffic peaked in December.' },
+  { front: 'to level off', back: 'sich einpendeln, stagnieren (nach Anstieg oder Rückgang)', example: 'After two years of growth, sales have levelled off.', note: 'Amerikanisch: leveled off.' },
+  { front: 'a sharp rise', back: 'ein starker, plötzlicher Anstieg', example: 'There was a sharp rise in costs in the third quarter.', note: 'Gegenstück: a slight rise = ein leichter Anstieg.' },
+  { front: 'year-on-year (YoY)', back: 'im Vergleich zum Vorjahr', example: 'Profits grew by 8 % year-on-year.', note: 'Amerikanisch meist: year-over-year.' },
+  { front: 'quarter (Q1–Q4)', back: 'Quartal', example: 'Our results for Q3 will be published next week.' },
+  { front: 'percentage point', back: 'Prozentpunkt', example: 'Unemployment fell by two percentage points, from 7 % to 5 %.', note: 'Von 7 % auf 5 % sind zwei Prozentpunkte, aber knapp 29 Prozent weniger.' },
+  { front: 'to account for', back: 'ausmachen (einen Anteil); erklären', example: 'Online sales account for 40 % of our revenue.' },
+]);
+
+const phrasalVerbs = group('Phrasal Verbs', [
+  { front: 'to carry out', back: 'durchführen, ausführen', example: 'We carried out a survey among our customers.' },
+  { front: 'to come up with', back: 'sich etwas ausdenken, auf etwas kommen', example: 'She came up with a great idea for the campaign.' },
+  { front: 'to set up', back: 'einrichten, gründen, organisieren', example: "I'll set up a meeting with the client for next week.", note: 'Als Nomen: a setup = ein Aufbau, eine Konfiguration.' },
+  { front: 'to put off', back: 'verschieben, aufschieben', example: "Let's put off the decision until we have the final figures.", note: 'Ähnlich: to postpone (förmlicher).' },
+  { front: 'to call off', back: 'absagen', example: 'The conference was called off because of the strike.', note: 'Ähnlich: to cancel.' },
+  { front: 'to figure out', back: 'herausfinden, verstehen, lösen', example: "We still need to figure out why the server crashed." },
+  { front: 'to run out of', back: 'etwas aufbrauchen, ausgehen (Vorrat, Zeit)', example: "We're running out of time – let's skip the last point.", note: 'Das Subjekt ist die Person: We ran out of paper = Uns ist das Papier ausgegangen.' },
+  { front: 'to turn down', back: 'ablehnen', example: 'He turned down the job offer because of the long commute.', note: 'Auch: leiser stellen (turn down the music).' },
+  { front: 'to bring up', back: '(ein Thema) ansprechen, zur Sprache bringen', example: "I'd like to bring up the budget issue in the next meeting.", note: 'Auch: Kinder großziehen.' },
+  { front: 'to fill in for someone', back: 'jemanden vertreten, für jemanden einspringen', example: "Can you fill in for me at tomorrow's meeting?" },
+]);
+
+const marketing = group('Marketing & Vertrieb', [
+  { front: 'target audience', back: 'Zielgruppe', example: 'Our target audience is small and medium-sized businesses.', note: 'Auch: target group.' },
+  { front: 'lead', back: 'Interessent, potenzieller Kunde (Vertriebskontakt)', example: 'The trade fair generated over 200 new leads.' },
+  { front: 'sales pitch', back: 'Verkaufsgespräch, Verkaufsargumentation', example: 'He gave a short sales pitch at the start of the meeting.' },
+  { front: 'unique selling point (USP)', back: 'Alleinstellungsmerkmal', example: 'Our USP is the 24-hour customer service.', note: 'Amerikanisch auch: unique selling proposition.' },
+  { front: 'to close a deal', back: 'einen Abschluss machen, ein Geschäft abschließen', example: 'We finally closed the deal with the Spanish distributor.' },
+  { front: 'market share', back: 'Marktanteil', example: 'The company increased its market share to 15 %.' },
+  { front: 'brand awareness', back: 'Markenbekanntheit', example: 'The campaign aims to increase brand awareness among young people.' },
+  { front: 'conversion rate', back: 'Konversionsrate (Anteil der Besucher, die z. B. kaufen)', example: 'The new checkout page improved our conversion rate by 2 %.' },
+  { front: 'upselling', back: 'Verkauf einer höherwertigen oder zusätzlichen Leistung', example: 'Upselling to the premium plan is a key goal for our sales team.', note: 'Verwandt: cross-selling = ergänzende Produkte anbieten.' },
+  { front: 'word of mouth', back: 'Mundpropaganda', example: 'Most of our new customers find us through word of mouth.' },
+]);
+
+const itProjects = group('IT-Projekte', [
+  { front: 'requirements', back: 'Anforderungen', example: "Let's collect the requirements before we start coding.", note: 'Das Lastenheft heißt oft requirements specification.' },
+  { front: 'backlog', back: 'Backlog, Liste offener Aufgaben', example: 'This feature is in the backlog, but not planned yet.' },
+  { front: 'sprint', back: 'Sprint (feste Arbeitsphase, meist zwei Wochen)', example: "We'll fix the login bug in the next sprint.", note: 'Aus Scrum. Am Ende steht ein sprint review.' },
+  { front: 'proof of concept (PoC)', back: 'Machbarkeitsnachweis', example: 'We built a quick proof of concept to test the new API.' },
+  { front: 'go-live', back: 'Produktivstart, Inbetriebnahme', example: 'The go-live of the new CRM is planned for March.', note: 'Als Verb: to go live.' },
+  { front: 'to roll out', back: 'einführen, ausrollen', example: 'We will roll out the update to all users next week.', note: 'Als Nomen: a rollout.' },
+  { front: 'downtime', back: 'Ausfallzeit, Stillstand', example: 'The migration will cause about two hours of downtime.' },
+  { front: 'workaround', back: 'Behelfslösung, Umgehungslösung', example: "There's no fix yet, but we found a workaround." },
+  { front: 'legacy system', back: 'Altsystem', example: 'Our billing still runs on a legacy system from the 1990s.' },
+  { front: 'to migrate', back: 'migrieren, umziehen (Daten oder Systeme)', example: "We're migrating all our data to the cloud." },
+]);
+
+const purchasing = group('Einkauf & Lieferanten', [
+  { front: 'supplier', back: 'Lieferant, Zulieferer', example: 'We are looking for a new supplier for packaging.' },
+  { front: 'purchase order (PO)', back: 'Bestellung, Bestellschein', example: 'Please send us a purchase order so we can process your request.' },
+  { front: 'to place an order', back: 'eine Bestellung aufgeben', example: "We'd like to place an order for 500 units." },
+  { front: 'lead time', back: 'Lieferzeit, Vorlaufzeit', example: 'The lead time for custom parts is six weeks.' },
+  { front: 'out of stock', back: 'nicht vorrätig, ausverkauft', example: 'This model is currently out of stock.', note: 'Gegenteil: in stock = vorrätig.' },
+  { front: 'backorder', back: 'Rückstand (bestellt, aber noch nicht lieferbar)', example: 'Your item is on backorder and will ship next month.' },
+  { front: 'volume discount', back: 'Mengenrabatt', example: 'We offer a 10 % volume discount on orders over 1,000 units.' },
+  { front: 'shipment', back: 'Lieferung, Sendung', example: 'The shipment left our warehouse this morning.' },
+  { front: 'payment terms', back: 'Zahlungsbedingungen', example: 'Our payment terms are 30 days net.', note: '„30 days net“ = zahlbar innerhalb von 30 Tagen ohne Abzug.' },
+  { front: 'to source', back: 'beschaffen, einkaufen (bei einem Lieferanten)', example: 'We source most of our components from Asia.' },
+]);
+
+const idioms = group('Idioms', [
+  { front: 'to think outside the box', back: 'über den Tellerrand hinausdenken, unkonventionell denken', example: 'We need to think outside the box to reach younger customers.' },
+  { front: 'a ballpark figure', back: 'eine grobe Schätzung, ein Richtwert', example: "Can you give me a ballpark figure for the project costs?", note: 'Aus dem Baseball: ballpark = Stadion.' },
+  { front: 'to get the ball rolling', back: 'etwas ins Rollen bringen, den Anfang machen', example: "Let's get the ball rolling with a short introduction round." },
+  { front: 'to hit the ground running', back: 'sofort voll loslegen (ohne Anlaufzeit)', example: 'Our new colleague hit the ground running and closed two deals in her first week.' },
+  { front: 'the bottom line', back: 'das Entscheidende, unterm Strich; auch: der Gewinn', example: 'The bottom line is that we need more staff.', note: 'Eigentlich die letzte Zeile einer Bilanz, in der der Gewinn steht.' },
+  { front: 'to call it a day', back: 'Schluss machen (für heute), Feierabend machen', example: "It's almost seven – let's call it a day." },
+  { front: 'to cut corners', back: 'an der falschen Stelle sparen, pfuschen', example: "We can't cut corners on safety." },
+  { front: 'back to the drawing board', back: 'zurück auf Anfang, noch einmal von vorn planen', example: "The client rejected the design, so it's back to the drawing board." },
+  { front: 'to go the extra mile', back: 'mehr tun als nötig, sich besonders anstrengen', example: 'Our support team always goes the extra mile for customers.' },
+  { front: 'a steep learning curve', back: 'viel Neues in kurzer Zeit lernen müssen', example: 'The new software has a steep learning curve.', note: 'Falle: „steep“ meint hier viel Aufwand, nicht schnellen Erfolg.' },
+]);
+
+const leadership = group('Personal & Führung', [
+  { front: 'line manager', back: 'direkte Führungskraft, Vorgesetzte(r)', example: 'Please ask your line manager to approve your holiday request.', note: 'Amerikanisch meist: direct manager oder supervisor.' },
+  { front: 'direct report', back: 'direkt unterstellte(r) Mitarbeiter(in)', example: 'She has five direct reports in her team.' },
+  { front: 'one-on-one (1:1)', back: 'Einzelgespräch (zwischen Führungskraft und Mitarbeiter)', example: 'I have a one-on-one with my manager every Monday.', note: 'Britisch auch: one-to-one.' },
+  { front: 'onboarding', back: 'Einarbeitung neuer Mitarbeiter', example: 'Our onboarding programme takes two weeks.' },
+  { front: 'to lead by example', back: 'mit gutem Beispiel vorangehen', example: 'A good manager leads by example and is never late to meetings.' },
+  { front: 'to micromanage', back: 'jedes Detail kontrollieren, übermäßig kontrollieren', example: 'Nobody likes a boss who micromanages every email.' },
+  { front: 'to empower', back: 'befähigen, ermächtigen, Verantwortung übertragen', example: 'We want to empower our teams to make their own decisions.' },
+  { front: 'to give someone credit', back: 'jemandem Anerkennung zollen, jemandem etwas zugutehalten', example: 'Let me give Tom credit for the idea – it was his.' },
+  { front: 'staff turnover', back: 'Personalfluktuation', example: 'High staff turnover is costing us a lot of money.', note: 'Falle: turnover allein heißt im britischen Englisch oft Umsatz.' },
+  { front: 'morale', back: 'Moral, Stimmung (im Team)', example: 'Team morale has improved since we introduced flexible hours.', note: 'Nicht verwechseln mit moral = Moral im ethischen Sinn.' },
+]);
+
 export const businessEnglishDeck: SeedDeck = {
   id: 'business-english',
   name: 'Corporate Business English',
@@ -245,5 +349,9 @@ export const businessEnglishDeck: SeedDeck = {
     ...added('2026-10-31', [...phone, ...hiring]),
     ...added('2026-11-07', [...service, ...travel]),
     ...added('2026-11-14', [...contracts, ...feedback]),
+    ...added('2026-12-12', [...remote, ...numbers]),
+    ...added('2026-12-19', [...phrasalVerbs, ...marketing]),
+    ...added('2026-12-26', [...itProjects, ...purchasing]),
+    ...added('2027-01-02', [...idioms, ...leadership]),
   ],
 };
