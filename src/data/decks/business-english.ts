@@ -303,6 +303,32 @@ const purchasing = group('Einkauf & Lieferanten', [
   { front: 'to source', back: 'beschaffen, einkaufen (bei einem Lieferanten)', example: 'We source most of our components from Asia.' },
 ]);
 
+const idioms = group('Idioms', [
+  { front: 'to think outside the box', back: 'über den Tellerrand hinausdenken, unkonventionell denken', example: 'We need to think outside the box to reach younger customers.' },
+  { front: 'a ballpark figure', back: 'eine grobe Schätzung, ein Richtwert', example: "Can you give me a ballpark figure for the project costs?", note: 'Aus dem Baseball: ballpark = Stadion.' },
+  { front: 'to get the ball rolling', back: 'etwas ins Rollen bringen, den Anfang machen', example: "Let's get the ball rolling with a short introduction round." },
+  { front: 'to hit the ground running', back: 'sofort voll loslegen (ohne Anlaufzeit)', example: 'Our new colleague hit the ground running and closed two deals in her first week.' },
+  { front: 'the bottom line', back: 'das Entscheidende, unterm Strich; auch: der Gewinn', example: 'The bottom line is that we need more staff.', note: 'Eigentlich die letzte Zeile einer Bilanz, in der der Gewinn steht.' },
+  { front: 'to call it a day', back: 'Schluss machen (für heute), Feierabend machen', example: "It's almost seven – let's call it a day." },
+  { front: 'to cut corners', back: 'an der falschen Stelle sparen, pfuschen', example: "We can't cut corners on safety." },
+  { front: 'back to the drawing board', back: 'zurück auf Anfang, noch einmal von vorn planen', example: "The client rejected the design, so it's back to the drawing board." },
+  { front: 'to go the extra mile', back: 'mehr tun als nötig, sich besonders anstrengen', example: 'Our support team always goes the extra mile for customers.' },
+  { front: 'a steep learning curve', back: 'viel Neues in kurzer Zeit lernen müssen', example: 'The new software has a steep learning curve.', note: 'Falle: „steep“ meint hier viel Aufwand, nicht schnellen Erfolg.' },
+]);
+
+const leadership = group('Personal & Führung', [
+  { front: 'line manager', back: 'direkte Führungskraft, Vorgesetzte(r)', example: 'Please ask your line manager to approve your holiday request.', note: 'Amerikanisch meist: direct manager oder supervisor.' },
+  { front: 'direct report', back: 'direkt unterstellte(r) Mitarbeiter(in)', example: 'She has five direct reports in her team.' },
+  { front: 'one-on-one (1:1)', back: 'Einzelgespräch (zwischen Führungskraft und Mitarbeiter)', example: 'I have a one-on-one with my manager every Monday.', note: 'Britisch auch: one-to-one.' },
+  { front: 'onboarding', back: 'Einarbeitung neuer Mitarbeiter', example: 'Our onboarding programme takes two weeks.' },
+  { front: 'to lead by example', back: 'mit gutem Beispiel vorangehen', example: 'A good manager leads by example and is never late to meetings.' },
+  { front: 'to micromanage', back: 'jedes Detail kontrollieren, übermäßig kontrollieren', example: 'Nobody likes a boss who micromanages every email.' },
+  { front: 'to empower', back: 'befähigen, ermächtigen, Verantwortung übertragen', example: 'We want to empower our teams to make their own decisions.' },
+  { front: 'to give someone credit', back: 'jemandem Anerkennung zollen, jemandem etwas zugutehalten', example: 'Let me give Tom credit for the idea – it was his.' },
+  { front: 'staff turnover', back: 'Personalfluktuation', example: 'High staff turnover is costing us a lot of money.', note: 'Falle: turnover allein heißt im britischen Englisch oft Umsatz.' },
+  { front: 'morale', back: 'Moral, Stimmung (im Team)', example: 'Team morale has improved since we introduced flexible hours.', note: 'Nicht verwechseln mit moral = Moral im ethischen Sinn.' },
+]);
+
 export const businessEnglishDeck: SeedDeck = {
   id: 'business-english',
   name: 'Corporate Business English',
@@ -326,5 +352,6 @@ export const businessEnglishDeck: SeedDeck = {
     ...added('2026-12-12', [...remote, ...numbers]),
     ...added('2026-12-19', [...phrasalVerbs, ...marketing]),
     ...added('2026-12-26', [...itProjects, ...purchasing]),
+    ...added('2027-01-02', [...idioms, ...leadership]),
   ],
 };

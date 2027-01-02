@@ -2,6 +2,7 @@ import type { Deck } from '../types';
 import { aiDeck } from './decks/ai';
 import { businessEnglishDeck } from './decks/business-english';
 import { biasesDeck } from './decks/biases';
+import { bodyDeck } from './decks/body';
 import { dockerKubernetesDeck } from './decks/docker-kubernetes';
 import { englishGrammarDeck } from './decks/english-grammar';
 import { financeDeck } from './decks/finance';
@@ -48,4 +49,5 @@ export const builtInDecks: SeedDeck[] = [
   aiDeck,
   philosophersDeck,
   inventionsDeck,
+  bodyDeck,
 ];

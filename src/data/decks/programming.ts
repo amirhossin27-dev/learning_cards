@@ -25,6 +25,8 @@ const CLOUD = 'Cloud & DevOps';
 const NETWORKS = 'Netzwerke';
 const PATTERNS = 'Entwurfsmuster';
 const CONCURRENCY = 'Nebenläufigkeit';
+const VERSIONING = 'Versionierung';
+const OBSERVABILITY = 'Logging & Monitoring';
 
 // The first release.
 const classics = [
@@ -278,6 +280,38 @@ const concurrency = group(CONCURRENCY, [
   { front: 'Was ist die Event Loop in JavaScript?', back: 'Der Mechanismus, mit dem JavaScript in nur einem Thread viele Aufgaben abarbeitet: Fertige Ereignisse und Rückrufe werden nacheinander aus einer Warteschlange ausgeführt.', note: 'Darum blockiert eine lange Berechnung die ganze Seite.' },
 ]);
 
+const moreJs = group(JS, [
+  { front: 'Was machen map(), filter() und reduce() in JavaScript?', back: 'map() wandelt jedes Element um, filter() behält nur passende Elemente, reduce() fasst alle zu einem Wert zusammen.', note: '[1, 2, 3].map(x => x * 2) ergibt [2, 4, 6].' },
+  { front: 'Was ist ein Template Literal in JavaScript?', back: 'Ein String in Backticks, in den man Werte mit ${…} einsetzt: `Hallo ${name}`', note: 'Er darf auch über mehrere Zeilen gehen.' },
+  { front: 'Was ist Destructuring in JavaScript?', back: 'Werte direkt aus Objekten oder Arrays in Variablen holen: const { name, alter } = person;' },
+  { front: 'Was macht der Spread-Operator ... in JavaScript?', back: 'Er entpackt die Elemente eines Arrays oder Objekts, z. B. zum Kopieren oder Zusammenfügen: [...a, ...b]' },
+  { front: 'null vs. undefined in JavaScript', back: 'undefined: Es wurde (noch) kein Wert zugewiesen. null: bewusst „kein Wert“.' },
+  { front: 'Was macht ?. (Optional Chaining) in JavaScript?', back: 'Greift nur dann auf eine Eigenschaft zu, wenn der Wert davor nicht null oder undefined ist – sonst kommt undefined statt eines Fehlers.', note: 'kunde?.adresse?.ort. Dazu passt ?? für einen Ersatzwert: name ?? "unbekannt".' },
+  { front: 'Wozu dient fetch() in JavaScript?', back: 'Damit holt der Browser Daten von einem Server, z. B. von einer API. Das Ergebnis ist ein Promise.', note: 'const res = await fetch(url); const daten = await res.json();' },
+]);
+
+const solidMore = group(CLEAN, [
+  { front: 'Was ist das Liskovsche Substitutionsprinzip?', back: 'Das L in SOLID: Eine Unterklasse muss sich überall dort verwenden lassen, wo ihre Oberklasse erwartet wird, ohne dass etwas kaputtgeht.', note: 'Klassisches Gegenbeispiel: ein Quadrat als Unterklasse von Rechteck.' },
+  { front: 'Was ist das Interface-Segregation-Prinzip?', back: 'Das I in SOLID: Lieber mehrere kleine, passgenaue Schnittstellen als eine große, von der jeder nur einen Teil braucht.' },
+  { front: 'Was ist das Dependency-Inversion-Prinzip?', back: 'Das D in SOLID: Code soll von Abstraktionen (Schnittstellen) abhängen, nicht von konkreten Klassen.', note: 'Dadurch lassen sich Teile austauschen, z. B. eine echte Datenbank gegen einen Mock im Test.' },
+]);
+
+const versioning = group(VERSIONING, [
+  { front: 'Was bedeutet Semantic Versioning (z. B. 2.4.1)?', back: 'MAJOR.MINOR.PATCH: MAJOR steigt bei inkompatiblen Änderungen, MINOR bei neuen Funktionen, PATCH bei Fehlerkorrekturen.' },
+  { front: 'Was ist ein Breaking Change?', back: 'Eine Änderung, nach der bestehender Code, der die Software nutzt, nicht mehr funktioniert – z. B. eine umbenannte Funktion.', note: 'Nach Semantic Versioning erhöht man dafür die erste Zahl.' },
+  { front: 'Was bedeutet ^1.2.3 in der package.json?', back: 'Erlaubt sind alle Versionen ab 1.2.3 bis ausschließlich 2.0.0 – also neue Minor- und Patch-Versionen.', note: '~1.2.3 erlaubt nur Patch-Versionen (bis ausschließlich 1.3.0).' },
+]);
+
+const observability = group(OBSERVABILITY, [
+  { front: 'Welche Log-Level gibt es typischerweise?', back: 'DEBUG, INFO, WARN, ERROR (manchmal auch TRACE und FATAL) – von ausführlich bis kritisch.', note: 'In Produktion schreibt man meist ab INFO oder WARN mit.' },
+  { front: 'Was ist strukturiertes Logging?', back: 'Log-Einträge als Felder statt als freier Text, z. B. im JSON-Format. So lassen sie sich leicht durchsuchen und auswerten.', note: '{"level": "error", "user": 42, "msg": "Zahlung fehlgeschlagen"}' },
+  { front: 'Was ist ein Stacktrace?', back: 'Die Liste der Funktionsaufrufe, die zu einem Fehler geführt haben, mit Datei und Zeilennummer. Der wichtigste Hinweis beim Debugging.' },
+  { front: 'Logging vs. Monitoring', back: 'Logging hält einzelne Ereignisse fest. Monitoring beobachtet laufend Kennzahlen wie Antwortzeit oder Fehlerrate und schlägt bei Problemen Alarm.' },
+  { front: 'Was ist Alerting?', back: 'Automatische Benachrichtigung, wenn ein Messwert eine Schwelle überschreitet, z. B. eine E-Mail, wenn die Fehlerrate über 5 % steigt.', note: 'Zu viele Alarme stumpfen ab – Fachwort: alert fatigue.' },
+  { front: 'Was ist ein SLA?', back: 'Ein Service Level Agreement: eine vertragliche Zusage zur Qualität eines Dienstes, z. B. 99,9 % Verfügbarkeit.', note: '99,9 % erlauben rund 8,8 Stunden Ausfall im Jahr.' },
+  { front: 'Was ist Distributed Tracing?', back: 'Eine Anfrage wird auf ihrem Weg durch mehrere Dienste verfolgt. So sieht man, wo Zeit verloren geht oder ein Fehler entsteht.', note: 'Verbreitet ist der Standard OpenTelemetry.' },
+]);
+
 export const programmingDeck: SeedDeck = {
   id: 'programming',
   name: 'Programmieren Basics',
@@ -296,5 +330,6 @@ export const programmingDeck: SeedDeck = {
     ...added('2026-12-12', [...regex, ...webSecurity, ...auth]),
     ...added('2026-12-19', [...crypto, ...databases, ...cloud]),
     ...added('2026-12-26', [...networks, ...patterns, ...concurrency]),
+    ...added('2027-01-02', [...moreJs, ...solidMore, ...versioning, ...observability]),
   ],
 };

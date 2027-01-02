@@ -35,9 +35,9 @@ Prüfen vor dem Pull Request:
 - [x] Künstliche Intelligenz: Grundbegriffe (2026-12-12)
 - [x] Philosophen und ihre Ideen (2026-12-19)
 - [x] Erfindungen und ihre Erfinder (2026-12-26)
+- [x] Der menschliche Körper (2027-01-02)
 - [ ] Krypto & Blockchain
 - [ ] IT-Sicherheit im Alltag
-- [ ] Der menschliche Körper
 - [ ] Tierwelt: erstaunliche Fakten
 - [ ] Deutsche Rechtschreibung: typische Fallen
 - [ ] Rhetorik & Stilmittel
@@ -56,8 +56,8 @@ Prüfen vor dem Pull Request:
 
 ### Themen für Business English
 
-Weitere Phrasal Verbs, Idioms, Personal & Führung, Rechtliches & Datenschutz, weitere Grammatik-Eselsbrücken, weitere False Friends.
+Weitere Phrasal Verbs, weitere Idioms, Rechtliches & Datenschutz, Messen & Veranstaltungen, weitere Grammatik-Eselsbrücken, weitere False Friends.
 
 ### Themen für Programmieren Basics
 
-Mehr JavaScript, weitere SOLID-Prinzipien, Versionierung (SemVer), Logging & Monitoring, Barrierefreiheit im Web, Performance.
+TypeScript-Grundlagen, Barrierefreiheit im Web, Performance & Caching, Agile & Scrum, Linux-Grundlagen.
